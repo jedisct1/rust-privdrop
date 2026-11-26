@@ -5,7 +5,6 @@ description = "Drop privileges on Unix by switching from root to another user or
 authors = ["Frank Denis <github@pureftpd.org>"]
 keywords = ["privileges", "drop", "unix", "chroot", "setuid"]
 license = "ISC"
-homepage = "https://github.com/jedisct1/rust-privdrop"
 repository = "https://github.com/jedisct1/rust-privdrop"
 categories = ["os::unix-apis"]
 edition = "2018"
