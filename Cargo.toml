@@ -11,5 +11,5 @@ edition = "2018"
 include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
-libc = "0.2.189"
+libc = "0.2.191"
 nix = { version = "0.30.1", features = ["user", "fs"] }
