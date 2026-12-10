@@ -8,6 +8,7 @@ license = "ISC"
 repository = "https://github.com/jedisct1/rust-privdrop"
 categories = ["os::unix-apis"]
 edition = "2018"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 libc = "0.2.189"
